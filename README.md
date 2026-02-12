@@ -1,6 +1,6 @@
 ### Hi there, I'm Lucas Antônio 💻
 
-Sou estudante de Ciência da Computação, com experiência prática em desenvolvimento de sistemas web adquirida no Polo de Inovação IFMG. Atuo principalmente com Python e Django no back-end, além de HTML, CSS e JavaScript no front-end.
+Sou estudante de Ciência da Computação, com experiência prática em desenvolvimento de sistemas web. Atuo principalmente com Python e Django no back-end, além de HTML, CSS e JavaScript no front-end.
 
 Tenho experiência com manipulação e análise de dados utilizando Pandas, além da criação de dashboards e visualizações com Plotly e Matplotlib. Também trabalho com bancos de dados SQL, versionamento com Git e desenvolvimento de APIs REST.
 
