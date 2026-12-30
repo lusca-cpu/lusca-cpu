@@ -1,10 +1,8 @@
 ### Olá, eu sou o Lucas Antônio 💻
 
-Desenvolvedor web formado em **Ciência da Computação pelo IFMG**, em busca de uma oportunidade como **desenvolvedor júnior**.
+Desenvolvedor júnior formado em **Ciência da Computação pelo IFMG**.
 
-Atuo principalmente com **Python e Django** no back-end e no desenvolvimento de APIs REST, além de HTML, CSS e JavaScript no front-end. Estagiei por um ano no Polo de Inovação IFMG, com desenvolvimento de sistemas.
-
-Também trabalho com análise e visualização de dados (Pandas, Plotly e Matplotlib), bancos de dados SQL e Git.
+Gosto de resolver problemas com software, principalmente usando **Python**. Tenho experiência com sistemas e APIs REST, automação e análise de dados, além de ter estudado a fundo compiladores no meu TCC.
 
 ## 🚀 Projetos em destaque
 
